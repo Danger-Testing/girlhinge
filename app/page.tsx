@@ -2,64 +2,56 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="min-h-screen bg-[#F5F0F0] pb-24">
+      {/* Header */}
+      <header className="bg-white shadow-sm">
+        <div className="text-center py-10 px-5">
+          <div className="inline-flex items-center justify-center gap-3 mb-2">
+            <Image
+              src="/assets/h-icon.png"
+              alt="Girl Hinge"
+              width={40}
+              height={40}
+              className="w-10 h-10"
+            />
+            <h1 className="text-4xl md:text-5xl font-bold text-black tracking-tight">
+              Girl Hinge
+            </h1>
+          </div>
+          <p className="text-lg text-black/60 font-medium mt-2">
+            see life on the other side
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </header>
+
+      {/* Content */}
+      <main className="max-w-[420px] mx-auto px-5 py-8">
+        <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5 duration-200 mb-6 animate-fadeInUp">
+          <Image
+            src="/assets/chat-screenshot.jpg"
+            alt="Girl Hinge Chat Example"
+            width={420}
+            height={896}
+            className="w-full h-auto"
+            priority
+          />
         </div>
       </main>
+
+      {/* Sticky Footer Button */}
+      <div className="fixed bottom-0 left-0 right-0 bg-gradient-to-t from-white via-white to-transparent p-5 pb-8 z-50">
+        <a
+          href="https://apps.apple.com/us/app/appstar-your-life/id6755724457"
+          className="flex flex-col items-center gap-0.5 w-full max-w-[420px] mx-auto bg-[#734066] text-white rounded-[26px] px-6 py-4 shadow-lg shadow-[#734066]/30 hover:bg-[#67295F] hover:shadow-xl hover:shadow-[#734066]/40 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200"
+        >
+          <span className="text-[17px] font-semibold tracking-wide">
+            Try it now
+          </span>
+          <span className="text-[13px] font-normal opacity-90 tracking-wide">
+            live on appstar
+          </span>
+        </a>
+      </div>
     </div>
   );
 }
